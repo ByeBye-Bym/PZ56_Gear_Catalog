@@ -1,0 +1,9 @@
+{
+  "name": "pz56-gear-catalog",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ПЗ 56: Фильтрация и сортировка серверных данных",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
