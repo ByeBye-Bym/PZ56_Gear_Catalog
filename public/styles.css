@@ -324,3 +324,16 @@ select:focus-visible {
     border-radius: 18px;
   }
 }
+
+.rating-filter {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  cursor: pointer;
+}
+.toolbar .rating-filter input {
+  min-width: 0;
+  width: auto;
+  margin: 0;
+}
