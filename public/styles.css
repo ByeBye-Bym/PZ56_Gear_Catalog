@@ -151,7 +151,7 @@ select:focus-visible {
   align-items: center;
   flex-wrap: wrap;
 }
-.toolbar input,
+.toolbar #search,
 .toolbar select {
   padding: 12px 13px;
   border: 1px solid #cbd5e5;
@@ -310,7 +310,7 @@ select:focus-visible {
     align-items: flex-start;
   }
   .toolbar,
-  .toolbar input,
+  .toolbar #search,
   .toolbar select {
     width: 100%;
   }
